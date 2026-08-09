@@ -1,0 +1,6 @@
+{
+  "name": "Stock Research Academy & Live Market Analytics",
+  "description": "Stock Research Academy - Real-time stock market data, interactive price trend charts, paper trading, AI stock research, and stock academy training courses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
